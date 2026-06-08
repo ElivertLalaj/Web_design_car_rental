@@ -1,0 +1,297 @@
+
+body {
+    background: #0b0b0b;
+    color: white;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 18px 60px;
+
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(20px);
+
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 22px;
+    letter-spacing: 3px;
+}
+
+nav a {
+    margin-left: 20px;
+    color: #aaa;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav {
+    margin-right: 140px;
+
+}
+
+nav a:hover {
+    color: white;
+    text-shadow: 0 0 10px rgba(255,90,95,0.6);
+}
+
+
+.banner {
+    height: 40vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)),
+    url('https://images.unsplash.com/photo-1617814076367-b759c7d7e738') center/cover;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 42px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+#vehicles-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 60px 8%;
+}
+
+
+.vehicle-row {
+    display: flex;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+
+    border-radius: 16px;
+    overflow: hidden;
+
+    box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+    transition: 0.3s;
+}
+
+.vehicle-row:hover {
+    transform: translateY(-5px);
+}
+
+
+.vehicle-card {
+    width: 340px;
+    flex-shrink: 0;
+}
+
+.vehicle-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.vehicle-info {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    flex: 1;
+}
+
+.vehicle-info h2 {
+    font-size: 22px;
+}
+
+
+.specs {
+    display: flex;
+    gap: 15px;
+    font-size: 14px;
+    color: #bbb;
+}
+
+
+.price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #ff5a5f;
+}
+
+
+.desc {
+    color: #aaa;
+}
+
+
+.book-btn {
+    margin-top: 10px;
+    padding: 10px 15px;
+    background: linear-gradient(90deg, #ff5a5f, #ff2d55);
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    width: fit-content;
+    transition: 0.3s;
+}
+
+.book-btn:hover {
+    transform: scale(1.05);
+}
+
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0,0,0,0.7);
+    backdrop-filter: blur(8px);
+
+    justify-content: center;
+    align-items: center;
+
+    z-index: 2000;
+
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+
+.modal-content {
+    width: 420px;
+    max-width: 90%;
+
+    background: linear-gradient(145deg, #0f172a, #020617);
+    color: white;
+
+    border-radius: 20px;
+    padding: 25px;
+
+    box-shadow:
+        0 20px 60px rgba(0,0,0,0.8),
+        inset 0 0 20px rgba(255,255,255,0.03);
+
+    animation: slideUp 0.4s ease;
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(40px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 20px;
+}
+
+.modal-header h2 {
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+.close-btn {
+    cursor: pointer;
+    font-size: 18px;
+    opacity: 0.7;
+    transition: 0.3s;
+}
+
+.close-btn:hover {
+    opacity: 1;
+}
+
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    font-size: 13px;
+    color: #aaa;
+    margin-bottom: 5px;
+}
+
+.input-group input {
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+
+    background: rgba(255,255,255,0.06);
+    color: white;
+
+    outline: none;
+}
+
+
+.input-group.highlight input {
+    background: rgba(255,90,95,0.15);
+    color: #ff5a5f;
+    font-weight: bold;
+}
+
+
+.date-row {
+    display: flex;
+    gap: 10px;
+}
+
+
+.modal-footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.btn {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+.btn.close {
+    background: rgba(255,255,255,0.1);
+    color: white;
+}
+
+.btn.close:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+
+.btn.save {
+    background: linear-gradient(135deg, #ff5a5f, #ff2d55);
+    color: white;
+}
+
+.btn.save:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(255,45,85,0.4);
+}

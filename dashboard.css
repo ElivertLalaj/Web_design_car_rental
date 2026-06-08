@@ -1,0 +1,31 @@
+.dashboard-table {
+    width: 90%;
+    margin: 30px auto;
+    border-collapse: collapse;
+}
+
+.dashboard-table th, td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+.dashboard-table img {
+    width: 100px;
+}
+
+.edit-btn {
+    background: orange;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.delete-btn {
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="chatbot.css">
+    <title>DriveNow Car Rental</title>
+
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">DriveNow</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="cars.html">Cars</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="booking-bar">
+            <input type="text" id="locationInput" placeholder="Pick-up Location">
+            <input type="date" id="startDate">
+            <input type="date" id="endDate">
+
+            <select id="carSelect">
+                <option value="">Select Car</option>
+                <option value="mercedes">Mercedes</option>
+                <option value="bmw">BMW</option>
+                <option value="lamborghini">Lamborghini</option>
+                <option value="volvo">Volvo</option>
+                <option value="audi">Audi</option>
+            </select>
+
+            <button onclick="searchCar()">Search</button>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Choose Your Brand</h2>
+
+        <div class="brand-grid">
+
+            <a href="vehicle.html?brand=mercedes" class="brand-card">
+                <img src="images/benz.jpg">
+                <div class="overlay">
+                    <h3>Mercedes</h3>
+                    <p>Luxury, comfort and premium driving experience.</p>
+                </div>
+            </a>
+
+            <a href="vehicle.html?brand=bmw" class="brand-card">
+                <img src="images/bmw.jpg">
+                <div class="overlay">
+                    <h3>BMW</h3>
+                    <p>Performance and sporty driving.</p>
+                </div>
+            </a>
+
+            <a href="vehicle.html?brand=audi" class="brand-card">
+                <img src="images/audi.jpg">
+                <div class="overlay">
+                    <h3>Audi</h3>
+                    <p>Modern design with advanced technology.</p>
+                </div>
+            </a>
+
+            <a href="vehicle.html?brand=lamborghini" class="brand-card">
+                <img src="images/lambo.jpg">
+                <div class="overlay">
+                    <h3>Lamborghini</h3>
+                    <p>Extreme luxury and supercar power.</p>
+                </div>
+            </a>
+
+            <a href="vehicle.html?brand=volvo" class="brand-card">
+                <img src="images/volvo.jpg">
+                <div class="overlay">
+                    <h3>Volvo</h3>
+                    <p>Safety, minimalism and comfort.</p>
+                </div>
+            </a>
+
+        </div>
+    </section>
+
+    <section class="about">
+        <div class="about-container">
+
+            <h2>About Us</h2>
+
+            <p>
+                We are a premium car rental service offering luxury, sport, and economy vehicles
+                for any occasion. Our mission is to provide a fast, simple, and reliable booking
+                experience with top-quality vehicles and excellent customer service.
+            </p>
+
+            <div class="about-stats">
+
+                <div class="stat">
+                    <h3>500+</h3>
+                    <p>Cars Available</p>
+                </div>
+
+                <div class="stat">
+                    <h3>10k+</h3>
+                    <p>Happy Clients</p>
+                </div>
+
+                <div class="stat">
+                    <h3>24/7</h3>
+                    <p>Support</p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="reviews">
+
+        <h2>What Our Clients Say</h2>
+
+        <div class="reviews-grid">
+
+            <div class="review-card">
+                <p>"Amazing service! The booking process was super fast and easy."</p>
+                <h4>— Mark D.</h4>
+            </div>
+
+            <div class="review-card">
+                <p>"The cars were in perfect condition. Highly recommend!"</p>
+                <h4>— Sarah L.</h4>
+            </div>
+
+            <div class="review-card">
+                <p>"Luxury experience at a great price. Will book again."</p>
+                <h4>— John K.</h4>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="section contact">
+        <h2 style="text-align:center;">Contact Us</h2>
+
+        <form>
+            <input type="text" placeholder="Your Name">
+            <input type="email" placeholder="Email">
+            <textarea rows="5" placeholder="Your Message"></textarea>
+            <button>Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 DriveNow | Car Rental</p>
+    </footer>
+
+    <!-- FLOAT BUTTON -->
+    <div class="chat-toggle" onclick="toggleChat()">💬</div>
+
+    <div class="chat-container" id="chatbot">
+        <div class="chat-header">
+            <h2>Assistant</h2>
+        </div>
+
+        <div class="chat-box" id="chatBox"></div>
+
+        <div class="chat-input">
+            <input type="text" id="userInput">
+            <button onclick="sendMessage()">Send</button>
+        </div>
+    </div>
+
+    <div class="chat-container">
+        <div class="chat-header">
+            <h2>DriveNow Assistant</h2>
+        </div>
+
+        <div class="chat-box" id="chatBox">
+            <div class="bot-message">Hi 👋 How can I help you?</div>
+        </div>
+
+        <div class="chat-input">
+            <input type="text" id="userInput" placeholder="Type a message...">
+            <button onclick="sendMessage()">Send</button>
+        </div>
+    </div>
+
+    <script src="chatbot.js"></script>
+    <script src="index.js"></script>
+
+</body>
+
+
+</html>

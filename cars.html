@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>All Cars</title>
+    <link rel="stylesheet" href="cars.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="chatbot.css">
+
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">DriveNow</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="cars.html">Cars</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+    <section class="cars-banner">
+        <h1>Our Fleet</h1>
+    </section>
+
+    <div id="cars-container"></div>
+
+    <div class="modal" id="bookingModal">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h2>Book Your Car</h2>
+                <span class="close-btn" onclick="closeBooking()">✕</span>
+            </div>
+
+            <div class="modal-body">
+
+                <div class="input-group">
+                    <label>Class</label>
+                    <input type="text" id="carClass" readonly>
+                </div>
+
+                <div class="input-group">
+                    <label>Car</label>
+                    <input type="text" id="carName" readonly>
+                </div>
+
+                <div class="input-group highlight">
+                    <label>Price</label>
+                    <input type="text" id="carPrice" readonly>
+                </div>
+
+                <div class="date-row">
+                    <div class="input-group">
+                        <label>Start Date</label>
+                        <input type="date" id="startDate">
+                    </div>
+
+                    <div class="input-group">
+                        <label>End Date</label>
+                        <input type="date" id="endDate">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="modal-footer">
+                <button class="btn close" onclick="closeBooking()">Cancel</button>
+                <button class="btn save" onclick="saveBooking()">Confirm Booking</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- FLOAT BUTTON -->
+    <div class="chat-toggle" onclick="toggleChat()">💬</div>
+
+    <div class="chat-container" id="chatbot">
+        <div class="chat-header">
+            <h2>Assistant</h2>
+        </div>
+
+        <div class="chat-box" id="chatBox"></div>
+
+        <div class="chat-input">
+            <input type="text" id="userInput">
+            <button onclick="sendMessage()">Send</button>
+        </div>
+    </div>
+
+    <script src="vehicle.js"></script>
+    <script src="cars.js"></script>
+    <script src="index.js"></script>
+    <script src="chatbot.js"></script>
+
+</body>
+
+</html>
